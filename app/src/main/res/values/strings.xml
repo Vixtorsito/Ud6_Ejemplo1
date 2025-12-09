@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Ud6_Ejemplo1</string>
+    <string name="cargando">Cargando</string>
+    <string name="error_de_conexion">Error de conexión</string>
+    <string name="pantalla_datos">Pantalla Datos</string>
+    <string name="pantalla_peliculas">Pantalla Peliculas</string>
+</resources>
